@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there, I'm [Your Name] 👋
 
-<!--
-**abdulrehman-AI-ML/abdulrehman-AI-ML** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! I am an aspiring **Machine Learning Engineer** currently building my foundation in data manipulation and Python programming. 
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🌱 **Currently Learning:** Exploring the world of data and working toward my ultimate goal of mastering **Machine Learning**.
+- 🧹 **What I Do:** I spend my time cleaning messy datasets, practicing data analysis, and building small Python projects to sharpen my skills.
+- 💡 **Open to:** Beginner-friendly collaborations, feedback on my code, and learning tips from the community.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+Right now, my toolkit is focused on the core building blocks of data science:
+
+![Python](https://shields.io)
+![Pandas](https://shields.io)
+![NumPy](https://shields.io)
+
+---
+
+### 🎯 My Roadmap
+- [x] Learn Python basics
+- [x] Data manipulation & cleaning with **Pandas** and **NumPy**
+- [ ] Data Visualization (Matplotlib / Seaborn)
+- [ ] Machine Learning algorithms (Scikit-Learn)
+- [ ] Deep Learning & AI
+
+---
+
+### 📫 Connect with Me
+- **Email:** [abdulrehman5428ghj@gmail.com]
+
+*Thanks for stopping by! Feel free to check out my repositories below to see what I've been working on.*
