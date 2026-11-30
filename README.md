@@ -26,7 +26,7 @@ Right now, my toolkit is focused on the core building blocks of data science:
 - [ ] Deep Learning & AI
 
 ---
-
+  
 ### 📫 Connect with Me
 - **Email:** [abdulrehman5428ghj@gmail.com]
 
